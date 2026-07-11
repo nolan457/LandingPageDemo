@@ -21,9 +21,9 @@
     </header>
 
     <main>
-        <section class="relative bg-cover bg-center py-20 text-white" style="background-image: url(./img/biker-viaje.jpg); ">
-            <div class="absolute inset-0 bg-black/10"></div>
-            <div class="container mx-auto p-8 text-center flex flex-col justify-center">
+        <section class="relative bg-cover bg-center py-20 text-white" style="background-image: url(./img/biker-viaje.jpg);">
+            <div class="absolute inset-0 backdrop-brightness-90"></div>
+            <div class="relative mx-auto p-8 text-center flex flex-col justify-center">
                 <h1 class="text-4xl font-bold mb-4 text-shadow-xs text-shadow-gray-500">Bienvenido Biker!</h1>
                 <p class="text-lg text-shadow-xs text-shadow-gray-500">Se miembro de nuestra comunidad y accede a nuestros servicios.</p>
             </div>
@@ -31,15 +31,23 @@
 
         <section id="about" class="py-20">
             <div class="container mx-auto p-8 text-center">
-                <h2 class="text-3xl font bold mb-4">Acerca de Nosotros</h2>
+                <h2 class="text-3xl mb-4">Acerca de Nosotros</h2>
                 <p class="text-lg text-grey-700">Descubre nuestra Visión y Filosofía</p>
             </div>
         </section>
 
+        <section id="services" class="py-20">
+            <div class="container mx-auto p-8 text-center">
+                <h2 class="text-3xl mb-4">Servicios</h2>
+                <p class="text-lg text-gray-700">Contamos con repuestos y productos en nuestro taller.</p>
+            </div>
+            <div id="services-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8"></div>
+        </section>
+
         <section id="contact" class="py-20">
             <div class="container mx-auto p-8 text-center">
-                <h2 class="text-3xl font bold mb-4">Contáctanos</h2>
-                <p class="text-lg text-grey-700">¿Quieres formar parte de nuestra comunidad? ¿Necesitas nuestro servicio para un evento?</p>
+                <h2 class="text-3xl mb-4">Contáctanos</h2>
+                <p class="text-lg text-grey-700">¿Necesitas de nuestros servicios?</p>
                 <a href="bikerbrothers:info@gmail.com" class="inline-block mt-4 px-4 py-2 bg-amber-700/85 text-white rounded-md shadow-sm hover:bg-amber-700">Envíanos un correo</a>
             </div>
         </section>
@@ -48,5 +56,7 @@
     <footer class="border-t border-gray-200 bg-white/80 py-6 text-center text-sm text-gray-600 backdrop-blur-sm">
         <p>© 2026 Biker Brothers · Creado el 9 de julio de 2026</p>
     </footer>
+
+    <script src="/src/js/ServiceData.js"></script>
 </body>
 </html>
