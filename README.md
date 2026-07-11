@@ -2,8 +2,6 @@
 
 Una landing page moderna y responsiva para la comunidad de motociclistas **Biker Brothers**. Esta plataforma permite a los miembros acceder a servicios de guía de viajes, taller mecánico y equipamiento para motociclistas.
 
-Pagina: https://nolan457.github.io/LandingPageDemo/
-
 ---
 
 ## 🚀 Características
